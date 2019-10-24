@@ -26,11 +26,6 @@ The SeLo security locker is an affordable, wall-mounted option that allows for p
 -  MAY have a camera to record activity
 -  MAY be weather resistant
 
-**System Architecture**
-
-![level 1 block diagram](images/LockBox.JPG)
-
-
 **Design Specification**
 - **Sensor:** Pin/Password/FingerPrint/RFID, etc.
 - **Proccessor:**  Atmel ATMega32U4 8-bit Microcontroller.
