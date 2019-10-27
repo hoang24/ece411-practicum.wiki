@@ -1,4 +1,6 @@
-# SeLo SECURITY LOCKER
+# Product Design Specification (PDS) - Practicum HW #3
+
+## SeLo SECURITY LOCKER
 
 #### Executive Summary / Concept of Operation**
 
@@ -26,6 +28,11 @@ The SeLo security locker is an affordable, wall-mounted option that allows for p
 -  MAY have a camera to record activity
 -  MAY be weather resistant
 
+**System Architecture**
+
+![level 1 block diagram](https://github.com/hoang24/ece411-practicum/blob/master/images/LockBox.JPG)
+
+
 **Design Specification**
 - **Sensor:** Pin/Password/FingerPrint/RFID, etc.
 - **Proccessor:**  Atmel ATMega32U4 8-bit Microcontroller.
@@ -35,4 +42,3 @@ The SeLo security locker is an affordable, wall-mounted option that allows for p
 - **Firmware:** Unlikely, but may need software to verify the Pin/Password or FingerPrint.
 - **Arduino:** Will use Arduino to communicate with the microcontroller.
 - **Development environment:** Arduino IDE run on Windows OS.
-
